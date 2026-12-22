@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新安影院17影视_新安热门影片在线选座_影院影讯与场次查询</title>
+<meta name="description" content="新安影院17影视官方网站，提供新安地区热门影片影讯、在线选座购票、今日场次查询、会员卡权益与观影攻略，打造轻松惬意的城市观影体验。">
+<meta name="keywords" content="新安影院17影视,新安影院,17影视,在线选座,影院影讯,场次查询">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.xinancinema17.example/">
+<meta property="og:title" content="新安影院17影视_新安热门影片在线选座_影院影讯与场次查询">
+<meta property="og:description" content="新安影院17影视，热门影片影讯、在线选座、场次查询与会员权益一站式观影服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f5c5a;
+  --brand-2:#14837c;
+  --brand-light:#e6f2f1;
+  --accent:#e0763a;
+  --accent-soft:#fbeade;
+  --ink:#16232b;
+  --ink-2:#3c4f59;
+  --ink-3:#6b7f89;
+  --line:#dfe8ec;
+  --bg:#f6f9fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,60,60,.08);
+  --shadow-hover:0 18px 40px rgba(15,60,60,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;padding:.5rem 0;
+}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1.6vw,1.35rem);
+  letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.62em;height:.62em;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:inline-block;flex:0 0 auto;
+}
+.primary-nav{margin-left:auto;}
+.nav-list{display:flex;gap:.25rem;flex-wrap:wrap;}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);transition:background .25s,color .25s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-light);color:var(--brand);}
+.nav-list a[aria-current="true"]{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;
+  position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:12px;right:12px;height:2px;background:var(--ink-2);
+  border-radius:2px;transition:transform .28s,opacity .28s;
+}
+.nav-toggle span:nth-child(1){top:15px;}
+.nav-toggle span:nth-child(2){top:21px;}
+.nav-toggle span:nth-child(3){top:27px;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(20,131,124,.22),transparent 60%),
+    radial-gradient(900px 420px at 5% 110%,rgba(224,118,58,.16),transparent 62%),
+    linear-gradient(180deg,#eef6f6 0%,#f6f9fa 100%);
+  padding:clamp(2.2rem,5vw,4.4rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{
+  display:grid;gap:clamp(1.5rem,4vw,3rem);
+  grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;color:var(--brand);
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.9rem);
+  letter-spacing:-.01em;
+  margin-bottom:.7rem;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand-2),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{color:var(--ink-2);font-size:clamp(1rem,1.2vw,1.1rem);max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.97rem;
+  transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(15,92,90,.28);}
+.btn-primary:hover{background:#0b4a48;transform:translateY(-2px);box-shadow:0 16px 32px rgba(15,92,90,.34);}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--brand);}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:.8rem;max-width:30rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.75rem .9rem;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.1rem,2vw,1.4rem);color:var(--brand);line-height:1.3;}
+.stat span{font-size:.8rem;color:var(--ink-3);}
+.hero-media{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(15,60,60,.22);
+  border:1px solid rgba(255,255,255,.7);
+}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:1.6rem 1.2rem .9rem;
+  background:linear-gradient(transparent,rgba(9,40,42,.82));
+  color:#fff;font-size:.88rem;
+}
+.floating-card{
+  position:absolute;top:1rem;right:1rem;
+  background:rgba(255,255,255,.94);border-radius:14px;
+  padding:.6rem .85rem;font-size:.8rem;color:var(--ink-2);
+  box-shadow:var(--shadow);backdrop-filter:blur(6px);
+}
+.floating-card strong{color:var(--brand);display:block;font-size:.95rem;}
+
+/* ---------- generic section ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.section-tag{
+  font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;display:block;
+}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:-.01em;}
+.section-head p{color:var(--ink-2);margin-top:.6rem;}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#eef6f6);}
+
+/* ---------- now showing / filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.5rem;
+}
+.chip{
+  padding:.4rem 1rem;border-radius:999px;background:#fff;
+  border:1px solid var(--line);font-size:.88rem;color:var(--ink-2);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .5rem .35rem 1rem;min-width:min(100%,17rem);
+}
+.search-box input{
+  border:none;background:transparent;font:inherit;color:var(--ink);
+  width:100%;outline:none;font-size:.92rem;
+}
+.search-box button{
+  background:var(--brand-light);color:var(--brand);border-radius:999px;
+  padding:.3rem .8rem;font-size:.85rem;white-space:nowrap;
+}
+.movie-grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));
+}
+.movie-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.movie-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c8dedd;}
+.movie-thumb{position:relative;overflow:hidden;}
+.movie-thumb img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .5s;}
+.movie-card:hover .movie-thumb img{transform:scale(1.06);}
+.movie-badge{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(15,92,90,.9);color:#fff;font-size:.74rem;
+  padding:.2rem .6rem;border-radius:999px;letter-spacing:.02em;
+}
+.movie-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.movie-body h3{font-size:1.05rem;margin-bottom:.3rem;}
+.movie-meta{font-size:.82rem;color:var(--ink-3);margin-bottom:.6rem;}
+.movie-desc{font-size:.9rem;color:var(--ink-2);flex:1;}
+.card-actions{
+  display:flex;align-items:center;gap:.5rem;margin-top:.9rem;
+  padding-top:.8rem;border-top:1px dashed var(--line);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  font-size:.83rem;color:var(--ink-3);padding:.3rem .6rem;border-radius:999px;
+  border:1px solid transparent;transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{background:var(--brand-light);color:var(--brand);}
+.icon-btn.liked{color:var(--accent);background:var(--accent-soft);}
+.icon-btn.saved{color:var(--brand);background:var(--brand-light);border-color:#c2dedb;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);
+  padding:2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- info cards ---------- */
+.feature-grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));
+}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.feature .ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.2rem;margin-bottom:.9rem;
+}
+.feature h3{font-size:1.05rem;}
+.feature p{font-size:.92rem;color:var(--ink-2);margin-bottom:0;}
+
+/* ---------- schedule table ---------- */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.93rem;}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:var(--brand-light);color:var(--brand);font-weight:700;font-size:.88rem;}
+tbody tr:hover{background:#f3fafa;}
+tbody tr:last-child td{border-bottom:none;}
+.hall-tag{
+  display:inline-block;padding:.12rem .55rem;border-radius:999px;
+  background:var(--accent-soft);color:#b4561c;font-size:.78rem;
+}
+.seat-left{color:var(--brand);font-weight:600;}
+.seat-few{color:var(--accent);font-weight:600;}
+
+/* ---------- split section ---------- */
+.split{
+  display:grid;gap:clamp(1.4rem,4vw,2.6rem);
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));
+  align-items:center;
+}
+.split-media{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.split-media img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.check-list li{
+  position:relative;padding-left:1.6rem;margin-bottom:.6rem;color:var(--ink-2);font-size:.95rem;
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:700;
+}
+
+/* ---------- faq ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.7rem;overflow:hidden;transition:border-color .25s;
+}
+.faq-item[open]{
+  border-color:#bfdcd9;box-shadow:var(--shadow);
+}
+.faq-item summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{
+  content:"+";color:var(--brand-2);font-size:1.25rem;font-weight:400;
+  transition:transform .25s;flex:0 0 auto;
+}
+.faq-item[open] summary::after{transform:rotate(45deg);}
+.faq-body{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem;}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,#0f5c5a,#14837c 60%,#1c9b8f);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));
+  align-items:center;box-shadow:0 24px 50px rgba(15,92,90,.26);
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.86);margin-bottom:0;}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55);}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22);}
+.cta .btn-primary{background:#fff;color:var(--brand);box-shadow:0 10px 26px rgba(0,0,0,.2);}
+.cta .btn-primary:hover{background:#f0f7f6;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#0d2f31;color:#cfe3e3;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2rem;
+}
+.footer-grid{
+  display:grid;gap:1.6rem;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c6c6;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.84rem;color:#8fb0b0;
+}
+
+/* ---------- floating tools ---------- */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:#0d2f31;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 14px 34px rgba(0,0,0,.28);
+  transition:transform .35s cubic-bezier(.2,.9,.3,1.2);z-index:120;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  box-shadow:0 12px 26px rgba(15,92,90,.36);opacity:0;visibility:hidden;
+  transform:translateY(10px);transition:opacity .3s,transform .3s,visibility .3s;z-index:110;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:#0b4a48;}
+
+/* ---------- modal ---------- */
+.modal{
+  position:fixed;inset:0;z-index:130;display:none;
+  align-items:center;justify-content:center;padding:1.2rem;
+  background:rgba(9,32,34,.55);backdrop-filter:blur(3px);
+}
+.modal.open{display:flex;}
+.modal-panel{
+  background:#fff;border-radius:20px;max-width:30rem;width:100%;
+  padding:1.6rem 1.5rem;box-shadow:0 30px 70px rgba(0,0,0,.3);
+  position:relative;animation:pop .28s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98);}to{opacity:1;transform:none;}}
+.modal-panel h3{margin-bottom:.6rem;font-size:1.1rem;padding-right:2rem;}
+.modal-panel p{font-size:.93rem;color:var(--ink-2);}
+.modal-close{
+  position:absolute;top:.7rem;right:.7rem;width:34px;height:34px;border-radius:50%;
+  background:var(--brand-light);color:var(--brand);font-size:1.1rem;line-height:1;
+}
+.modal-close:hover{background:#d5eae8;}
+.modal-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.1rem;}
+.modal-actions .btn{padding:.6rem 1.1rem;font-size:.9rem;}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1;}
+  .hero-media img{aspect-ratio:16/9;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(15,60,60,.12);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  .primary-nav.open{display:block;}
+  .nav-list{flex-direction:column;gap:.2rem;}
+  .nav-list a{padding:.7rem .9rem;border-radius:12px;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .filter-bar{gap:.5rem;}
+  .floating-card{font-size:.72rem;padding:.45rem .65rem;}
+  .cta{text-align:left;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;}
+  .card-actions{flex-wrap:wrap;}
+  .to-top{right:.8rem;bottom:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="新安影院17影视 首页"><span class="dot"></span>新安影院17影视</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#top" data-nav="top" aria-current="true">首页</a></li>
+        <li><a href="#movies" data-nav="movies">热映影片</a></li>
+        <li><a href="#schedule" data-nav="schedule">今日场次</a></li>
+        <li><a href="#experience" data-nav="experience">观影体验</a></li>
+        <li><a href="#guide" data-nav="guide">观影指南</a></li>
+        <li><a href="#faq" data-nav="faq">常见问题</a></li>
+        <li><a href="#contact" data-nav="contact">到店信息</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-eyebrow">新安本地 · 城市观影新据点 · 2026 冬季影季</span>
+        <h1 id="heroTitle">新安影院17影视：在家门口，看一场<em>舒服的电影</em></h1>
+        <p class="hero-lead">
+          新安影院17影视把影讯、在线选座、会员权益与观影服务放在同一处。这里没有冗长的排队和反复刷新，影片信息、班级场次、余座数量一目了然，让每一次走进影厅都从容而值得期待。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#movies">查看热映影片</a>
+          <a class="btn btn-ghost" href="#schedule">查询今日场次</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>8 个影厅</b><span>激光厅 / 巨幕厅 / 情侣厅</span></div>
+          <div class="stat"><b>日均 42 场</b><span>新安城区高频排片</span></div>
+          <div class="stat"><b>提前 7 天</b><span>预售场次与特惠票</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="新安影院17影视放映厅内景，观众在舒适的红色座椅上等待影片开场" width="1200" height="900" loading="eager">
+        <div class="floating-card">
+          <strong>今晚 19:40</strong>
+          激光厅 · 余座 38
+        </div>
+        <figcaption>新安影院17影视主影厅｜激光放映 · 全景声环绕 · 可躺式座椅</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- NOW SHOWING -->
+  <section id="movies" aria-labelledby="moviesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Now Showing</span>
+        <h2 id="moviesTitle">新安影院17影视热映影片</h2>
+        <p>本周正在新安影院17影视上映的影片，涵盖剧情、科幻、动画与纪录类型。可按题材筛选，也可直接用片名关键词检索，找到想看的场次后即可在线选座。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影片题材筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部影片</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <label class="search-box" aria-label="搜索影片名称">
+          <input type="search" id="movieSearch" placeholder="搜索片名或导演，如：星海" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </label>
+      </div>
+
+      <div class="movie-grid" id="movieGrid">
+        <article class="movie-card" data-genre="科幻" data-title="星海回声 林知远">
+          <div class="movie-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="科幻影片《星海回声》宣传图，深空背景下的空间站剪影" width="600" height="800" loading="lazy">
+            <span class="movie-badge">巨幕厅</span>
+          </div>
+          <div class="movie-body">
+            <h3>星海回声</h3>
+            <p class="movie-meta">科幻 / 128 分钟 / 林知远 执导</p>
+            <p class="movie-desc">一支深空探测小队在返航途中收到来自十二年前的自己发出的求救信号。影片以冷静的镜头语言讨论选择的重量，巨幕版本占比更高。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="126" aria-label="为星海回声点赞">
+                <span aria-hidden="true">♡</span><span class="num">126</span>
+              </button>
+              <button class="icon-btn save-btn" aria-label="收藏星海回声">
+                <span aria-hidden="true">☆</span>收藏
+              </button>
+              <button class="icon-btn copy-btn" data-copy="新安影院17影视·星海回声" aria-label="复制星海回声链接">
+                <span aria-hidden="true">⧉</span>链接
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-genre="剧情" data-title="长街十年 苏雨桐">
+          <div class="movie-thumb">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=600&q=70" alt="剧情影片《长街十年》海报，黄昏时分的城市老街道" width="600" height="800" loading="lazy">
+            <span class="movie-badge">激光厅</span>
+          </div>
+          <div class="movie-body">
+            <h3>长街十年</h3>
+            <p class="movie-meta">剧情 / 116 分钟 / 苏雨桐 执导</p>
+            <p class="movie-desc">一条街区，三代人，十年时间跨度的日常记忆。影片节奏温和，适合在夜晚场次慢慢看完，散场后仍有余味。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="98" aria-label="为长街十年点赞">
+                <span aria-hidden="true">♡</span><span class="num">98</span>
+              </button>
+              <button class="icon-btn save-btn" aria-label="收藏长街十年">
+                <span aria-hidden="true">☆</span>收藏
+              </button>
+              <button class="icon-btn copy-btn" data-copy="新安影院17影视·长街十年" aria-label="复制长街十年链接">
+                <span aria-hidden="true">⧉</span>链接
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-genre="动画" data-title="云朵邮差 陈小满">
+          <div class="movie-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="动画影片《云朵邮差》画面，柔和色彩下的云层与热气球" width="600" height="800" loading="lazy">
+            <span class="movie-badge">亲子场</span>
+          </div>
+          <div class="movie-body">
+            <h3>云朵邮差</h3>
+            <p class="movie-meta">动画 / 94 分钟 / 陈小满 执导</p>
+            <p class="movie-desc">一部为周末亲子场准备的温暖动画。小邮差每天把信送进云层，直到有一天她发现有一封没有人收的信。画面柔和、配乐轻快。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="154" aria-label="为云朵邮差点赞">
+                <span aria-hidden="true">♡</span><span class="num">154</span>
+              </button>
+              <button class="icon-btn save-btn" aria-label="收藏云朵邮差">
+                <span aria-hidden="true">☆</span>收藏
+              </button>
+              <button class="icon-btn copy-btn" data-copy="新安影院17影视·云朵邮差" aria-label="复制云朵邮差链接">
+                <span aria-hidden="true">⧉</span>链接
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-genre="悬疑" data-title="第七次敲门 何见川">
+          <div class="movie-thumb">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=70" alt="悬疑影片《第七次敲门》宣传图，昏暗走廊尽头的门与光" width="600" height="800" loading="lazy">
+            <span class="movie-badge">晚场</span>
+          </div>
+          <div class="movie-body">
+            <h3>第七次敲门</h3>
+            <p class="movie-meta">悬疑 / 105 分钟 / 何见川 执导</p>
+            <p class="movie-desc">同一间出租屋、七个深夜敲门声、一位不停改写记忆的目击者。线索建立在时间细节上，适合喜欢推理的观众二刷。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="112" aria-label="为第七次敲门点赞">
+                <span aria-hidden="true">♡</span><span class="num">112</span>
+              </button>
+              <button class="icon-btn save-btn" aria-label="收藏第七次敲门">
+                <span aria-hidden="true">☆</span>收藏
+              </button>
+              <button class="icon-btn copy-btn" data-copy="新安影院17影视·第七次敲门" aria-label="复制第七次敲门链接">
+                <span aria-hidden="true">⧉</span>链接
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-genre="纪录" data-title="山路之外 记录组">
+          <div class="movie-thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="纪录影片《山路之外》画面，山间公路上的清晨光景" width="600" height="800" loading="lazy">
+            <span class="movie-badge">点映</span>
+          </div>
+          <div class="movie-body">
+            <h3>山路之外</h3>
+            <p class="movie-meta">纪录 / 88 分钟 / 记录组 联合拍摄</p>
+            <p class="movie-desc">跟拍三位乡村教师一年的通勤路程。镜头克制，声音细节丰富，新安影院17影视安排小厅点映并保留映后交流时段。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="76" aria-label="为山路之外点赞">
+                <span aria-hidden="true">♡</span><span class="num">76</span>
+              </button>
+              <button class="icon-btn save-btn" aria-label="收藏山路之外">
+                <span aria-hidden="true">☆</span>收藏
+              </button>
+              <button class="icon-btn copy-btn" data-copy="新安影院17影视·山路之外" aria-label="复制山路之外链接">
+                <span aria-hidden="true">⧉</span>链接
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-genre="剧情" data-title="海边放映员 聂青">
+          <div class="movie-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="影片《海边放映员》画面，海边露天银幕与夜晚灯光" width="600" height="800" loading="lazy">
+            <span class="movie-badge">推荐</span>
+          </div>
+          <div class="movie-body">
+            <h3>海边放映员</h3>
+            <p class="movie-meta">剧情 / 121 分钟 / 聂青 执导</p>
+            <p class="movie-desc">一位老放映员守着海边最后一台胶片机，直到一个暑假，有个孩子执意要看完他所有的片子。故事关于坚持，也关于告别。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="143" aria-label="为海边放映员点赞">
+                <span aria-hidden="true">♡</span><span class="num">143</span>
+              </button>
+              <button class="icon-btn save-btn" aria-label="收藏海边放映员">
+                <span aria-hidden="true">☆</span>收藏
+              </button>
+              <button class="icon-btn copy-btn" data-copy="新安影院17影视·海边放映员" aria-label="复制海边放映员链接">
+                <span aria-hidden="true">⧉</span>链接
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" class="alt-bg" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Today&rsquo;s Schedule</span>
+        <h2 id="scheduleTitle">今日场次与余座查询</h2>
+        <p>下表为 2026 年 12 月 3 日新安影院17影视的部分场次安排。余座数据每十分钟更新一次，黄金时段座位紧张，建议提前在线预订。所有场次均可凭会员卡享受积分累积。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">新安影院17影视今日场次表</caption>
+          <thead>
+            <tr>
+              <th scope="col">开映时间</th>
+              <th scope="col">影片</th>
+              <th scope="col">影厅</th>
+              <th scope="col">版本</th>
+              <th scope="col">余座</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>10:20</td><td>云朵邮差</td><td><span class="hall-tag">3 号厅</span></td><td>国语 2D</td><td class="seat-left">余座 96</td>
+            </tr>
+            <tr>
+              <td>13:05</td><td>长街十年</td><td><span class="hall-tag">激光厅</span></td><td>国语 2D</td><td class="seat-left">余座 52</td>
+            </tr>
+            <tr>
+              <td>15:40</td><td>山路之外</td><td><span class="hall-tag">6 号厅</span></td><td>原声 2D</td><td class="seat-left">余座 40</td>
+            </tr>
+            <tr>
+              <td>17:15</td><td>云朵邮差</td><td><span class="hall-tag">3 号厅</span></td><td>国语 2D</td><td class="seat-left">余座 74</td>
+            </tr>
+            <tr>
+              <td>19:40</td><td>星海回声</td><td><span class="hall-tag">巨幕厅</span></td><td>IMAX 3D</td><td class="seat-few">仅余 38</td>
+            </tr>
+            <tr>
+              <td>20:25</td><td>第七次敲门</td><td><span class="hall-tag">情侣厅</span></td><td>国语 2D</td><td class="seat-few">仅余 16</td>
+            </tr>
+            <tr>
+              <td>21:10</td><td>海边放映员</td><td><span class="hall-tag">激光厅</span></td><td>国语 2D</td><td class="seat-left">余座 61</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem;font-size:.9rem;color:var(--ink-3);">提示：巨幕厅与情侣厅座位数较少，节假日与周末的夜间场次通常在开放预售当日即售出六成以上，请留意新安影院17影视的排片公告。</p>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" aria-labelledby="expTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Cinema Experience</span>
+        <h2 id="expTitle">在新安影院17影视的观影体验</h2>
+        <p>一座影院是否让人愿意反复前往，往往取决于银幕之外的细节。新安影院17影视从放映设备、空间动线到场内服务逐项打磨，让观影前后的每一分钟都顺畅。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>激光放映与全景声</h3>
+          <p>主影厅采用激光光源放映，画面亮度均匀，暗部层次保留更完整；配合全景声环绕系统，声音定位清晰，动作场面与对白都能听出比例。新安影院17影视的巨幕厅专门用于大制作科幻与动作影片。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>可躺式座椅与间距</h3>
+          <p>影厅排距加宽，前排不再有被压迫的观感。情侣厅配备可调节靠背与双人扶手，家庭观众可选亲子场次，儿童座椅垫可在入场时借用，让长时间观影更放松。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">▲</div>
+          <h3>自助取票与快速入场</h3>
+          <p>线上购票后凭取票码在自助机完成出票，平均不超过三十秒。新安影院17影视还提供分厅入场通道，散场时按影厅分段放行，减少拥挤与等待。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>观影小食与休息区</h3>
+          <p>候场区设置长桌、充电位与免费直饮水，小食柜台提供低糖爆米花与热饮。为避免气味干扰影厅空气，气味较重的食品仅限休息区食用。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">☰</div>
+          <h3>会员权益与积分</h3>
+          <p>会员卡每消费一元累积一分，积分可兑换特惠场次、影厅升级与限定周边。生日当月可领取一次观影礼遇，新安影院17影视会员还可提前一小时预览新片预告与点映信息。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">✚</div>
+          <h3>无障碍与亲子友好</h3>
+          <p>影厅设有轮椅席位与无障碍卫生间，入口设置缓坡；亲子场次降低音量峰值并保留场间灯光，方便家长照顾年幼观众。新安影院17影视也为听障观众提供部分场次的字幕提示牌。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE SPLIT -->
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="wrap split">
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=1200&q=70" alt="新安影院17影视候场区，观众在取票机前出示手机取票码" width="1200" height="750" loading="lazy">
+      </figure>
+      <div>
+        <span class="section-tag">Viewing Guide</span>
+        <h2 id="guideTitle">新安影院17影视观影指南</h2>
+        <p>第一次来的观众，按下面四步即可完成一次顺畅的观影流程。整个过程不需要现场排队，也无需反复询问工作人员。</p>
+        <ul class="check-list">
+          <li><strong>第一步 · 查场次：</strong>通过新安影院17影视页面查看当日影片与余座，确认影厅与版本，尤其是 3D 与巨幕场次需要提前确认眼镜领取方式。</li>
+          <li><strong>第二步 · 选座位：</strong>在线选座时，中后区第 7 至第 10 排通常视角最平稳；巨幕厅建议后退两排，避免视疲劳。</li>
+          <li><strong>第三步 · 取票入场：</strong>到场后使用自助机取票，开映前十分钟开始检票入场，迟到观众请从侧门轻声进入，减少对他人干扰。</li>
+          <li><strong>第四步 · 映后反馈：</strong>散场后可在影片卡片上留下点赞或收藏，方便下次快速找到看过或想看的影片。</li>
+        </ul>
+        <p style="margin-top:1rem;color:var(--ink-2);font-size:.94rem;">若遇排片调整或设备检修，新安影院17影视会提前通过公告与短信通知已购票观众，并提供改签或全额退票服务。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2 id="faqTitle">常见问题解答</h2>
+        <p>关于购票、退改签、会员权益与到店路线的常见疑问，集中整理如下，点击问题即可展开查看。</p>
+      </div>
+
+      <details class="faq-item" open>
+        <summary>新安影院17影视支持提前多久购票？</summary>
+        <div class="faq-body">预售周期通常为开映前七天，热门影片与巨幕厅场次会在预售首日开放。当前 2026 年 12 月上旬的排片已全部开放预售，特惠场次以页面标注为准。</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>购票后可以退票或改签吗？</summary>
+        <div class="faq-body">开映前两小时以上可申请改签同影片其他场次，每张票支持一次改签；开映前四小时以上可申请退票。若因影院原因取消场次，将全额退款并赠送积分补偿。</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>会员卡与在线购票可以同时使用吗？</summary>
+        <div class="faq-body">可以。在线选座结算时选择会员登录即可同时累积消费积分，积分在消费完成后次日到账。会员卡绑定的手机号仅用于通知与积分查询，不会用于其他用途。</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>儿童观影有什么要求？</summary>
+        <div class="faq-body">一位成年人可携带一名身高 1.3 米以下儿童免费观看出普通厅 2D 场次，但不包含座位，如需座位请另行购票。亲子场次建议选择白天及傍晚场，音响与灯光均已做柔和处理。</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>如何找到新安影院17影视的准确位置？</summary>
+        <div class="faq-body">影院位于新安城区商业街的影院楼层，可从商场中庭电梯直达。驾车观众可将车停在商场地下停车场，凭当日影票在服务台登记后享受三小时停车优惠。</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">这个周末，来新安影院17影视看一场电影</h2>
+          <p>把想看的故事留在银幕上，把看电影的时间留给自己。查好场次，选一个舒服的位置，剩下的交给新安影院17影视。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#schedule">查看今日场次</a>
+          <a class="btn btn-ghost" href="#movies">挑选热映影片</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>新安影院17影视</h3>
+        <p>新安城区观影服务品牌，提供热映影片影讯、在线选座、场次查询与会员权益，专注本地观众的实际观影体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#movies">热映影片推荐</a></li>
+          <li><a href="#schedule">今日场次表</a></li>
+          <li><a href="#experience">影厅与设备</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>到店信息</h3>
+        <ul>
+          <li>地址：新安城区商业街影院楼层</li>
+          <li>营业时间：09:30 — 次日 00:30</li>
+          <li>观众服务热线：仅供现场咨询</li>
+          <li>停车：凭票登记享三小时优惠</li>
+        </ul>
+      </div>
+      <div>
+        <h3>文明观影</h3>
+        <ul>
+          <li>影厅内请勿拍摄银幕</li>
+          <li>手机请调至静音或振动</li>
+          <li>散场请带走随身物品</li>
+          <li>场内请轻声交谈</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 新安影院17影视 版权所有</span>
+      <span>页面信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" type="button" data-close aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">影片信息</h3>
+    <p id="modalText">新安影院17影视提供影片场次与影厅信息查询，选择场次后可在线选座，凭取票码到场自助取票入场。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" data-close>知道了</button>
+      <a class="btn btn-ghost" href="#schedule">去看场次</a>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"新安影院17影视",
+  "alternateName":"新安影院17影视",
+  "description":"新安影院17影视官方站点，提供新安本地热映影片影讯、在线选座、今日场次查询、会员权益与观影指南。",
+  "url":"https://www.xinancinema17.example/",
+  "image":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70",
+  "openingHours":"Mo-Su 09:30-24:30",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"新安城区商业街影院楼层",
+    "addressLocality":"新安",
+    "addressCountry":"CN"
+  },
+  "screenCount":8,
+  "brand":{
+    "@type":"Brand",
+    "name":"新安影院17影视"
+  },
+  "makesOffer":{
+    "@type":"Offer",
+    "name":"在线选座购票",
+    "priceCurrency":"CNY"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- mobile nav ---- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- active nav on scroll ---- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function setActive(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      var isCur = current && a.getAttribute('href') === '#' + current.id;
+      if(isCur) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* ---- toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- movie filter + search ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.movie-card'));
+  var grid = document.getElementById('movieGrid');
+  var searchInput = document.getElementById('movieSearch');
+  var currentFilter = 'all';
+  var emptyTip = document.createElement('p');
+  emptyTip.className = 'empty-tip';
+  emptyTip.textContent = '没有找到匹配的影片，试试其他题材或换个关键词。';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var genre = card.getAttribute('data-genre') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var genreMatch = (currentFilter === 'all' || genre === currentFilter);
+      var kwMatch = (kw === '' || title.indexOf(kw) > -1);
+      var show = genreMatch && kwMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!emptyTip.parentNode) grid.appendChild(emptyTip);
+    } else if(emptyTip.parentNode){
+      emptyTip.parentNode.removeChild(emptyTip);
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var n = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+    showToast('已筛选出 ' + n + ' 部影片');
+  });
+
+  /* ---- like ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(liked){
+        numEl.textContent = base + 1;
+        showToast('已点赞这部影片');
+      } else {
+        numEl.textContent = base;
+      }
+    });
+  });
+
+  /* ---- save / collect ---- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved
+        ? '<span aria-hidden="true">★</span>已收藏'
+        : '<span aria-hidden="true">☆</span>收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---- copy link ---- */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '新安影院17影视';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text + ' — ' + location.href).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('已生成分享信息，可手动复制');
+        });
+      } else {
+        showToast('链接已生成，可手动复制');
+      }
+    });
+  });
+
+  /* ---- modal ---- */
+  var modal = document.getElementById('infoModal');
+  var modalText = document.getElementById('modalText');
+  document.querySelectorAll('[data-open-modal]').forEach(function(el){
+    el.addEventListener('click', function(){
+      modalText.textContent = el.getAttribute('data-open-modal');
+      modal.classList.add('open');
+    });
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal || e.target.hasAttribute('data-close')){
+      modal.classList.remove('open');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('open');
+  });
+
+  /* ---- back to top ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
